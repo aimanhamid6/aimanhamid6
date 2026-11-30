@@ -1,6 +1,5 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Aiman%20Hamid&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Aspiring%20Data%20Analyst%20%7C%20Business%20%26%20Computing%20Student&descAlignY=58&descSize=18" width="100%"/>
-</div>
+<h1 align="center">✨ Aiman Hamid ✨</h1>
+<p align="center"><b>Aspiring Data Analyst | Business &amp; Computing Student</b></p>
 
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A855F7&center=true&vCenter=true&width=650&lines=Hi+there!+I'm+Aiman+Hamid+%F0%9F%91%8B;Turning+raw+data+into+business+insights+%F0%9F%93%8A;Excel+%7C+SQL+%7C+Power+BI+%7C+Python;Always+learning%2C+always+growing+%F0%9F%8C%B1" alt="Typing SVG" />
@@ -119,4 +118,4 @@ An interactive sales dashboard built in Excel to analyze business performance.
   <a href="mailto:your-email@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%"/>
+
