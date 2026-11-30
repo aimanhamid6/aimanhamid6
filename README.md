@@ -1,11 +1,9 @@
-<!-- Animated header -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Aiman%20Hamid&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Developer%20%7C%20Learner%20%7C%20Creator&descAlignY=58&descSize=20" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Aiman%20Hamid&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Aspiring%20Data%20Analyst%20%7C%20Business%20%26%20Computing%20Student&descAlignY=58&descSize=18" width="100%"/>
 </div>
 
-<!-- Typing animation -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Hi+there!+I'm+Aiman+Hamid+%F0%9F%91%8B;Welcome+to+my+GitHub+profile+%E2%9C%A8;I+love+building+cool+things+%F0%9F%9A%80;Always+learning%2C+always+growing+%F0%9F%8C%B1" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A855F7&center=true&vCenter=true&width=650&lines=Hi+there!+I'm+Aiman+Hamid+%F0%9F%91%8B;Turning+raw+data+into+business+insights+%F0%9F%93%8A;Excel+%7C+SQL+%7C+Power+BI+%7C+Python;Always+learning%2C+always+growing+%F0%9F%8C%B1" alt="Typing SVG" />
 </div>
 
 <br>
@@ -21,31 +19,82 @@
 
 ## 👩‍💻 About Me
 
-```js
-const aiman = {
-  name: "Aiman Hamid",
-  role: "[Your Role e.g. Web Developer / Student]",
-  location: "Karachi, Pakistan 🇵🇰",
-  currentlyLearning: ["[Tech 1]", "[Tech 2]"],
-  currentlyBuilding: "[Your current project]",
-  funFact: "[Something fun about you]"
-};
+I'm a **Business & Computing** student at **Sohail University** (2024 – Present) with a growing passion for **data analysis and visualization**. I enjoy turning raw numbers into clear dashboards and insights that help businesses make better decisions.
+
+```python
+aiman = {
+    "name": "Aiman Hamid",
+    "studying": "BS Business & Computing @ Sohail University",
+    "focus": ["Data Analysis", "Dashboards", "Data Visualization"],
+    "currently_learning": ["Power BI", "SQL", "Python"],
+    "goal": "Become a professional Data Analyst 🚀"
+}
 ```
 
-- 🔭 Working on **[your project]**
-- 🌱 Learning **[your technologies]**
-- 🤝 Open to collaborate on **[project types]**
-- 💬 Ask me about **[your topics]**
+- 🎓 Studying **BS in Business & Computing** at Sohail University
+- 📊 Building interactive **dashboards** and exploring **business data**
+- 🌱 Currently learning **Power BI** and improving **Python**
+- 🤝 Class Representative (CR), connecting students and faculty
+- 📫 Open to internships and entry-level data analyst opportunities
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Skills
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,html,css,react,nodejs,git,github,vscode,figma&perline=10" />
-</div>
+**Technical**
 
-> Apni skills ke hisaab se icons badlein: https://skillicons.dev
+![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI_(Learning)-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Python](https://img.shields.io/badge/Python_(Basic)-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SPSS](https://img.shields.io/badge/SPSS-052FAD?style=for-the-badge&logo=ibm&logoColor=white)
+![MS Office](https://img.shields.io/badge/Microsoft_Office-D83B01?style=for-the-badge&logo=microsoftoffice&logoColor=white)
+
+**Core Areas:** Data Analysis • Data Visualization • Dashboard Development
+
+**Soft Skills:** Analytical Thinking • Problem Solving • Communication • Attention to Detail • Time Management • Teamwork
+
+---
+
+## 🚀 Featured Project
+
+### 📈 Superstore Sales Dashboard (Microsoft Excel)
+
+An interactive sales dashboard built in Excel to analyze business performance.
+
+- Created **KPI cards** for Total Sales, Orders, Customers and Units
+- Built **Pivot Tables, Pivot Charts and Slicers** for interactive analysis
+- Analyzed sales by **Category, Sub-Category, Region, State and Products**
+- Presented key business insights through clear data visualization
+
+**Tools:** Excel • Pivot Tables • Pivot Charts • Slicers • Dashboard Design • Data Analysis
+
+---
+
+## 🎓 Education
+
+**BS in Business & Computing**, Sohail University *(2024 – Present)*
+
+## 📜 Certifications & Training
+
+| Year | Course | Provider |
+|------|--------|----------|
+| 2026 | IBM Introduction to Data Analytics | Coursera |
+| 2023 | Diploma in Software Development | Pak College |
+| 2023 | Python Short Course | Pak College |
+| 2022 | Digital Marketing Course | Webdo |
+
+## 💼 Experience
+
+**Digital Marketing Associate (Remote)**, Webdo Solutions *(2022)*
+- Assisted in digital marketing campaigns
+- Supported online promotion activities
+- Collaborated with the team on client outreach and engagement
+
+**Class Representative (CR)**, Sohail University *(2024 – Present)*
+- Represent the class and act as a liaison between students and faculty
+- Coordinate class communication and share important academic updates
+- Assist in organizing academic activities and resolving student concerns
 
 ---
 
@@ -58,44 +107,6 @@ const aiman = {
 
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=aimanhamid6&theme=radical&hide_border=true" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=aimanhamid6&theme=react-dark&hide_border=true&area=true" width="100%"/>
-</div>
-
----
-
-## 🏆 Trophies
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=aimanhamid6&theme=radical&no-frame=true&no-bg=true&column=7" />
-</div>
-
----
-
-## 🐍 Contribution Snake
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/aimanhamid6/aimanhamid6/output/github-snake-dark.svg" width="100%" />
-</div>
-
----
-
-## 🚀 Featured Projects
-
-| Project | Description | Tech |
-|---------|-------------|------|
-| [Project One](https://github.com/aimanhamid6/project-one) | What it does | Python |
-| [Project Two](https://github.com/aimanhamid6/project-two) | What it does | React |
-| [Project Three](https://github.com/aimanhamid6/project-three) | What it does | HTML/CSS/JS |
-
----
-
-## 💬 Quote of the Day
-
-<div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" />
 </div>
 
 ---
